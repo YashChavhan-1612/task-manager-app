@@ -11,5 +11,3 @@ A client-side task management app built with vanilla JavaScript.
 - Responsive UI
 - XSS protection
 
-## How to Run
-Just open `index.html` in your browser.
